@@ -686,3 +686,7 @@ html[dir='ltr'] .branch-hero::after {
 .branch-hero-copy h3 { color: #fff; font-size: clamp(1.15rem, 2vw, 1.7rem); }
 .branch-hero-copy p { color: rgba(255, 255, 255, 0.82); font-size: 0.9rem; }
 @media (max-width: 640px) { .branch-hero-copy { max-width: 100%; } .branch-hero { height: 240px; } }
+
+html[lang='en'] .hero-title { font-size: clamp(2rem, 3.9vw, 3.35rem); }
+html[lang='en'] .hero-title .accent { display: inline; }
+@media (max-width: 640px) { .to-top { width: 40px; height: 40px; inset-inline-end: 12px; bottom: 14px; } }

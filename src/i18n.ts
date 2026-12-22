@@ -201,7 +201,7 @@ export const strings = {
       eyebrow: 'Weekly offers · until Thursday',
       badge: 'until Thursday',
       discountUp: 'UP TO',
-      title1: 'Everything for the house,',
+      title1: 'Everything for the house',
       title2: 'cheaper every week',
       sub: 'Seven branches, more than 12,000 products and real savings on what you buy every day. Fresh from the market, at prices you feel by the end of the month.',
       cta1: 'See weekly offers',
